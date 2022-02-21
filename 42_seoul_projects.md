@@ -4,30 +4,30 @@
 
 ### 0 circle
 
-Libft
+* Libft
 
 ### 1 circle
 
-ft_printf
-GNL
+* ft_printf
+* GNL
 
 ### 2 circle
 
-push_swap
-pipex
-FDF
+* push_swap
+* pipex
+* FDF
 
 ### 3 circle
 
-Philosophers
-minishell
+* Philosophers
+* minishell
 
 ### 4 circle
 
-C++
-CUB3D
+* C++
+* CUB3D
 
 ### 5 circle
 
-ft_container
-ft_irc
+* ft_container
+* ft_irc
