@@ -25,7 +25,7 @@
 ### 4 circle
 
 * [C++](https://github.com/delusidiot/42_seoul_projects/wiki/Cpp)
-* CUB3D
+* [CUB3D](https://github.com/delusidiot/42_seoul_projects/wiki/CUB3D)
 
 ### 5 circle
 
